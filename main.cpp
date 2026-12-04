@@ -14,18 +14,34 @@ void sum_pair() {
     (void)total;
 }
 
+void vector_max() {
+    std::vector<int> values;
+    values.push_back(11);
+    values.push_back(29);
+    values.push_back(7);
+    int best = values[0];
+    for (std::size_t i = 1; i < values.size(); ++i) {
+        if (values[i] > best) best = values[i];
+    }
+    (void)best;
+}
+
+void count_down() {
+    int acc = 0;
+    for (int i = 8; i > 0; --i) acc += i;
+    (void)acc;
+}
+
 extern "C" int calm_compass();
-extern "C" void placid_signal();
-extern "C" void frost_haven();
-extern "C" void cobalt_thicket();
-extern "C" void placid_delta();
+extern "C" void clever_kite();
+extern "C" void gentle_thicket();
 
 int main() {
     absolute_diff();
     sum_pair();
-    placid_signal();
-    frost_haven();
-    cobalt_thicket();
-    placid_delta();
+    vector_max();
+    count_down();
+    clever_kite();
+    gentle_thicket();
     return calm_compass();
 }
